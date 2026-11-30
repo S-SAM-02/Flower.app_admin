@@ -8,3 +8,13 @@
 .table-wrap{width:100%;overflow-x:auto}table{width:100%;min-width:700px;border-collapse:collapse}th,td{padding:12px 10px;border-bottom:1px solid #f0dce3;text-align:left;vertical-align:top;font-size:12px}th{color:#9b6679;letter-spacing:.06em;font-size:10px}.pill{display:inline-block;padding:5px 10px;border-radius:20px;background:#fde4ee;color:#a00049;font-size:11px}.adrow{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:12px}
 @media(max-width:900px){.sidebar{position:static;width:auto;padding:14px 16px}.brand{font-size:26px}.side-sub{margin:5px 8px 12px}.nav{display:flex;gap:6px;overflow-x:auto}.nav button{flex:0 0 auto;white-space:nowrap;padding:10px 12px}.main{margin-left:0;padding:18px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}}
 @media(max-width:480px){.main{padding:12px}.head{align-items:flex-start}.head h1{font-size:27px}.kpis{gap:8px}.kpi{padding:13px}.kpi b{font-size:25px}.card{padding:14px}.nav button{font-size:11px}.head .btn{padding:8px 10px}}
+
+
+/* Responsive admin shell repair */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+img,table{max-width:100%}
+.main{min-width:0}
+table{display:block;overflow-x:auto;white-space:nowrap}
+@media(max-width:900px){.sidebar{width:210px}.main{margin-left:210px;padding:22px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.sidebar{position:relative;width:100%;height:auto;max-height:none;padding:14px}.brand{font-size:25px}.side-sub{margin:6px 8px 12px}.nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:5px}.nav button{white-space:nowrap;flex:0 0 auto;padding:10px 12px}.main{margin:0;padding:14px;max-width:100%}.head{align-items:flex-start;flex-wrap:wrap}.head h1{font-size:26px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.kpi{min-width:0;padding:13px}.grid,.content-grid{grid-template-columns:minmax(0,1fr)!important}.card{min-width:0;overflow:hidden}.toolbar{flex-wrap:wrap}.field-row{grid-template-columns:minmax(0,1fr)!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
